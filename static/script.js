@@ -1,0 +1,214 @@
+const brewbotButton = document.getElementById("brewbotButton");
+const chatbot = document.getElementById("chatbot");
+const closeChat = document.getElementById("closeChat");
+
+const userInput = document.getElementById("userInput");
+const sendButton = document.getElementById("sendButton");
+const chatMessages = document.getElementById("chatMessages");
+
+const quickButtons = document.querySelectorAll(".quick-options button");
+
+// Conversation memory
+let conversationHistory = [];
+
+
+// OPEN CHATBOT
+brewbotButton.onclick = function () {
+    chatbot.style.display = "flex";
+    chatbot.style.visibility = "visible";
+    chatbot.style.opacity = "1";
+
+    userInput.focus();
+};
+
+
+// CLOSE CHATBOT
+closeChat.onclick = function () {
+    chatbot.style.display = "none";
+};
+
+
+// SEND MESSAGE
+async function sendMessage(customMessage = null) {
+
+    const message = customMessage || userInput.value.trim();
+
+    if (message === "") {
+        return;
+    }
+
+
+    // USER MESSAGE
+    const userMessage = document.createElement("div");
+
+    userMessage.className = "user-message";
+    userMessage.textContent = message;
+
+    chatMessages.appendChild(userMessage);
+
+    userInput.value = "";
+
+    chatMessages.scrollTop = chatMessages.scrollHeight;
+
+
+    // TYPING INDICATOR
+    const typingMessage = document.createElement("div");
+
+    typingMessage.className = "bot-message typing-message";
+    typingMessage.textContent = "BrewBot is typing... ☕";
+
+    chatMessages.appendChild(typingMessage);
+
+    chatMessages.scrollTop = chatMessages.scrollHeight;
+
+
+    sendButton.disabled = true;
+
+
+    try {
+
+        // SEND TO PYTHON
+        const response = await fetch(
+            "http://127.0.0.1:5000/chat",
+            {
+                method: "POST",
+
+                headers: {
+                    "Content-Type": "application/json"
+                },
+
+                body: JSON.stringify({
+                    message: message,
+                    history: conversationHistory
+                })
+            }
+        );
+
+
+        const data = await response.json();
+
+
+        // Remove typing message
+        typingMessage.remove();
+
+
+        if (!response.ok) {
+            throw new Error(data.reply || "Server error");
+        }
+
+
+        // SAVE MEMORY
+        conversationHistory.push({
+            role: "user",
+            content: message
+        });
+
+        conversationHistory.push({
+            role: "assistant",
+            content: data.reply
+        });
+
+
+        // Keep memory small
+        if (conversationHistory.length > 20) {
+            conversationHistory =
+                conversationHistory.slice(-20);
+        }
+
+
+        // BOT MESSAGE
+        const botMessage = document.createElement("div");
+
+        botMessage.className = "bot-message";
+        botMessage.textContent = data.reply;
+
+        chatMessages.appendChild(botMessage);
+
+        chatMessages.scrollTop = chatMessages.scrollHeight;
+
+    }
+
+    catch (error) {
+
+        typingMessage.remove();
+
+        console.error(error);
+
+        const errorMessage = document.createElement("div");
+
+        errorMessage.className = "bot-message";
+
+        errorMessage.textContent =
+            "Oops! I can't reach my coffee-powered brain right now ☕";
+
+        chatMessages.appendChild(errorMessage);
+
+    }
+
+    finally {
+
+        sendButton.disabled = false;
+        userInput.focus();
+
+    }
+}
+
+
+// SEND BUTTON
+sendButton.onclick = function () {
+    sendMessage();
+};
+
+
+// ENTER KEY
+userInput.addEventListener("keydown", function (event) {
+
+    if (event.key === "Enter") {
+
+        event.preventDefault();
+
+        sendMessage();
+
+    }
+
+});
+
+
+// ==========================================
+// QUICK BUTTONS
+// ==========================================
+
+quickButtons.forEach(function (button) {
+
+    button.addEventListener("click", function () {
+
+        const choice = button.textContent.trim();
+
+
+        if (choice.includes("Coffee")) {
+
+            sendMessage(
+                "Recommend me a coffee from Brew & Beyond."
+            );
+
+        }
+
+        else if (choice.includes("Matcha")) {
+
+            sendMessage(
+                "Recommend me a matcha drink."
+            );
+
+        }
+
+        else if (choice.includes("Surprise")) {
+
+            sendMessage(
+                "Surprise me with one drink from the menu!"
+            );
+
+        }
+
+    });
+
+});

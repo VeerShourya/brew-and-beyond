@@ -1,0 +1,1379 @@
+/* ==================================================
+   BREW & BEYOND
+   COMPLETE WEBSITE CSS
+================================================== */
+
+
+/* ==================================================
+   RESET
+================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #17130f;
+    color: #f7efe5;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    overflow-x: hidden;
+}
+
+button,
+input {
+    font-family: inherit;
+}
+
+
+/* ==================================================
+   NAVBAR
+================================================== */
+
+.navbar {
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 85px;
+
+    padding: 0 7%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    z-index: 100;
+}
+
+
+.logo {
+    font-size: 20px;
+
+    font-weight: 900;
+
+    letter-spacing: 3px;
+}
+
+
+.nav-links {
+    display: flex;
+
+    align-items: center;
+
+    gap: 35px;
+}
+
+
+.nav-links a {
+    color: #f7efe5;
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    transition: 0.3s;
+}
+
+
+.nav-links a:hover {
+    color: #d89a5b;
+}
+
+
+.order-btn {
+    border: none;
+
+    background: #f7efe5;
+
+    color: #17130f;
+
+    padding: 13px 26px;
+
+    border-radius: 30px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+
+.order-btn:hover {
+    background: #d89a5b;
+
+    transform: translateY(-2px);
+}
+
+
+
+/* ==================================================
+   HERO
+================================================== */
+
+.hero {
+    position: relative;
+
+    min-height: 100vh;
+
+    padding: 130px 8% 70px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            circle at 75% 45%,
+            #5b3a24 0%,
+            #2b1d15 25%,
+            #17130f 58%
+        );
+}
+
+
+.hero::before {
+    content: "";
+
+    position: absolute;
+
+    width: 550px;
+    height: 550px;
+
+    left: -250px;
+    bottom: -250px;
+
+    border-radius: 50%;
+
+    background: rgba(216, 154, 91, 0.15);
+
+    filter: blur(90px);
+}
+
+
+
+/* ==================================================
+   HERO TEXT
+================================================== */
+
+.hero-content {
+    position: relative;
+
+    width: 55%;
+
+    z-index: 2;
+}
+
+
+.small-text,
+.section-label {
+    color: #d89a5b;
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+    letter-spacing: 5px;
+}
+
+
+.small-text {
+    margin-bottom: 25px;
+}
+
+
+.hero h1 {
+    font-size: clamp(70px, 9vw, 145px);
+
+    line-height: 0.78;
+
+    letter-spacing: -6px;
+
+    font-weight: 900;
+}
+
+
+.hero h1 span {
+    color: #d89a5b;
+}
+
+
+.hero-description {
+    max-width: 520px;
+
+    margin-top: 35px;
+
+    color: #c8bbb0;
+
+    font-size: 17px;
+
+    line-height: 1.8;
+}
+
+
+
+/* ==================================================
+   HERO BUTTONS
+================================================== */
+
+.hero-buttons {
+    display: flex;
+
+    gap: 15px;
+
+    margin-top: 35px;
+}
+
+
+.main-btn,
+.second-btn {
+    display: inline-block;
+
+    padding: 15px 27px;
+
+    border-radius: 30px;
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    transition: 0.3s;
+}
+
+
+.main-btn {
+    background: #d89a5b;
+
+    color: #17130f;
+}
+
+
+.main-btn:hover {
+    background: #f0b679;
+
+    transform: translateY(-3px);
+}
+
+
+.second-btn {
+    border: 1px solid #786759;
+
+    color: white;
+}
+
+
+.second-btn:hover {
+    background: #f7efe5;
+
+    color: #17130f;
+
+    transform: translateY(-3px);
+}
+
+
+
+/* ==================================================
+   HERO COFFEE CARD
+================================================== */
+
+.hero-image {
+    position: relative;
+
+    width: 40%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    z-index: 2;
+}
+
+
+.coffee-card {
+    width: 350px;
+    height: 440px;
+
+    padding: 40px;
+
+    border-radius: 180px 180px 25px 25px;
+
+    border: 1px solid rgba(255,255,255,0.15);
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255,255,255,0.12),
+            rgba(255,255,255,0.03)
+        );
+
+    backdrop-filter: blur(10px);
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    box-shadow: 0 30px 80px rgba(0,0,0,0.4);
+
+    animation: floatingCoffee 4s ease-in-out infinite;
+}
+
+
+.coffee-card span {
+    margin-bottom: 30px;
+
+    font-size: 100px;
+}
+
+
+.coffee-card h2 {
+    margin-bottom: 15px;
+
+    font-size: 25px;
+}
+
+
+.coffee-card p {
+    color: #b9aaa0;
+
+    line-height: 1.7;
+}
+
+
+@keyframes floatingCoffee {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+
+
+/* ==================================================
+   MENU
+================================================== */
+
+.menu-section {
+    padding: 120px 7%;
+
+    background: #f2e9de;
+
+    color: #17130f;
+}
+
+
+.menu-section .section-label {
+    margin-bottom: 20px;
+}
+
+
+.menu-section > h2 {
+    max-width: 850px;
+
+    font-size: clamp(45px, 6vw, 82px);
+
+    line-height: 0.95;
+
+    letter-spacing: -4px;
+
+    font-weight: 900;
+}
+
+
+.menu-section > h2 span {
+    color: #d89a5b;
+}
+
+
+
+/* ==================================================
+   MENU GRID
+================================================== */
+
+.menu-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+
+    margin-top: 65px;
+}
+
+
+
+/* ==================================================
+   MENU CARDS
+================================================== */
+
+.menu-card {
+    overflow: hidden;
+
+    background: #fffaf4;
+
+    border-radius: 25px;
+
+    box-shadow:
+        0 10px 35px rgba(55,35,20,0.08);
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+
+.menu-card:hover {
+    transform: translateY(-12px);
+
+    box-shadow:
+        0 25px 60px rgba(55,35,20,0.18);
+}
+
+
+
+/* ==================================================
+   REAL DRINK IMAGES
+================================================== */
+
+.drink-image {
+    width: 100%;
+
+    height: 320px;
+
+    overflow: hidden;
+
+    background: #d6a06c;
+}
+
+
+.drink-image img {
+    display: block;
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform 0.6s ease;
+}
+
+
+.menu-card:hover .drink-image img {
+    transform: scale(1.07);
+}
+
+
+
+/* ==================================================
+   MENU INFORMATION
+================================================== */
+
+.menu-info {
+    padding: 28px;
+}
+
+
+.menu-info .category {
+    color: #a86532;
+
+    font-size: 10px;
+
+    letter-spacing: 3px;
+
+    font-weight: 800;
+}
+
+
+.menu-info h3 {
+    margin: 12px 0;
+
+    font-size: 25px;
+
+    line-height: 1.2;
+}
+
+
+.menu-info > p:not(.category) {
+    min-height: 52px;
+
+    color: #75685f;
+
+    font-size: 14px;
+
+    line-height: 1.6;
+}
+
+
+.menu-bottom {
+    margin-top: 25px;
+
+    padding-top: 20px;
+
+    border-top: 1px solid #e8ddd2;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 10px;
+}
+
+
+.menu-bottom strong {
+    font-size: 22px;
+}
+
+
+.menu-bottom button {
+    border: none;
+
+    background: transparent;
+
+    color: #9b5d2f;
+
+    font-size: 13px;
+
+    font-weight: 800;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+
+.menu-bottom button:hover {
+    color: #17130f;
+
+    transform: translateX(4px);
+}
+
+
+
+/* ==================================================
+   STORY
+================================================== */
+
+.story-section {
+    min-height: 85vh;
+
+    padding: 110px 8%;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8%;
+
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            circle at 15% 50%,
+            #302116,
+            #17130f 55%
+        );
+}
+
+
+.story-number {
+    color: #2b211a;
+
+    font-size: clamp(150px, 24vw, 390px);
+
+    font-weight: 900;
+
+    line-height: 0.8;
+
+    letter-spacing: -20px;
+
+    user-select: none;
+}
+
+
+.story-content {
+    position: relative;
+
+    max-width: 650px;
+
+    z-index: 2;
+}
+
+
+.story-content .section-label {
+    margin-bottom: 25px;
+}
+
+
+.story-content h2 {
+    font-size: clamp(45px, 6vw, 80px);
+
+    line-height: 1;
+
+    letter-spacing: -4px;
+
+    font-weight: 900;
+}
+
+
+.story-content h2 span {
+    color: #d89a5b;
+}
+
+
+.story-content > p:not(.section-label) {
+    margin-top: 25px;
+
+    color: #b7aaa0;
+
+    font-size: 17px;
+
+    line-height: 1.8;
+}
+
+
+
+/* ==================================================
+   BREWBOT PROMO
+================================================== */
+
+.brewbot-section {
+    min-height: 80vh;
+
+    padding: 110px 20px;
+
+    background:
+        radial-gradient(
+            circle at center,
+            #e7ad70,
+            #d58e49
+        );
+
+    color: #17130f;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+}
+
+
+.brewbot-big-icon {
+    margin-bottom: 30px;
+
+    font-size: 90px;
+
+    animation: floatingCoffee 3s ease-in-out infinite;
+}
+
+
+.brewbot-section .section-label {
+    margin-bottom: 20px;
+
+    color: #70441f;
+}
+
+
+.brewbot-section h2 {
+    font-size: clamp(45px, 6vw, 82px);
+
+    line-height: 1;
+
+    letter-spacing: -4px;
+
+    font-weight: 900;
+}
+
+
+.brewbot-section h2 span {
+    color: #fff4e7;
+}
+
+
+.brewbot-section > p:not(.section-label) {
+    max-width: 620px;
+
+    margin: 30px auto;
+
+    color: #51351f;
+
+    font-size: 17px;
+
+    line-height: 1.8;
+}
+
+
+.meet-brewbot-btn {
+    border: none;
+
+    padding: 17px 32px;
+
+    border-radius: 40px;
+
+    background: #17130f;
+
+    color: white;
+
+    font-size: 14px;
+
+    font-weight: 800;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 15px 30px rgba(45,25,10,0.25);
+
+    transition: 0.3s;
+}
+
+
+.meet-brewbot-btn:hover {
+    background: #2c211a;
+
+    transform: translateY(-5px);
+}
+
+
+
+/* ==================================================
+   FOOTER
+================================================== */
+
+footer {
+    padding: 70px 7%;
+
+    background: #0e0b09;
+
+    color: #8f8177;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 30px;
+}
+
+
+footer h2 {
+    margin-bottom: 8px;
+
+    color: white;
+
+    letter-spacing: 3px;
+}
+
+
+footer p {
+    font-size: 13px;
+}
+
+
+.footer-links {
+    display: flex;
+
+    gap: 25px;
+}
+
+
+.footer-links a {
+    color: #a99b91;
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    transition: 0.2s;
+}
+
+
+.footer-links a:hover {
+    color: #d89a5b;
+}
+
+
+
+/* ==================================================
+   FLOATING BREWBOT
+================================================== */
+
+.brewbot-floating {
+    position: fixed;
+
+    right: 30px;
+
+    bottom: 30px;
+
+    width: 65px;
+
+    height: 65px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background: #d89a5b;
+
+    font-size: 28px;
+
+    cursor: pointer;
+
+    z-index: 10000;
+
+    box-shadow:
+        0 12px 35px rgba(0,0,0,0.45);
+
+    transition: 0.3s;
+}
+
+
+.brewbot-floating:hover {
+    background: #efb372;
+
+    transform: scale(1.12) rotate(-8deg);
+}
+
+
+
+/* ==================================================
+   CHATBOT
+================================================== */
+
+.chatbot {
+    position: fixed;
+
+    right: 30px;
+
+    bottom: 110px;
+
+    width: 370px;
+
+    height: 520px;
+
+    overflow: hidden;
+
+    display: none;
+
+    flex-direction: column;
+
+    background: #f7efe5;
+
+    color: #17130f;
+
+    border-radius: 25px;
+
+    box-shadow:
+        0 25px 80px rgba(0,0,0,0.55);
+
+    z-index: 99999;
+}
+
+
+
+/* ==================================================
+   CHATBOT HEADER
+================================================== */
+
+.chatbot-header {
+    padding: 19px 20px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #241811,
+            #3d281b
+        );
+
+    color: white;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+}
+
+
+.chatbot-header h3 {
+    font-size: 19px;
+}
+
+
+.chatbot-header p {
+    margin-top: 4px;
+
+    color: #bba99c;
+
+    font-size: 11px;
+}
+
+
+.chatbot-header button {
+    border: none;
+
+    background: transparent;
+
+    color: white;
+
+    font-size: 30px;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+
+.chatbot-header button:hover {
+    transform: rotate(90deg);
+}
+
+
+
+/* ==================================================
+   CHAT MESSAGES
+================================================== */
+
+.chatbot-messages {
+    flex: 1;
+
+    padding: 20px;
+
+    overflow-y: auto;
+
+    background:
+        linear-gradient(
+            180deg,
+            #f7efe5,
+            #f3e8db
+        );
+}
+
+
+.bot-message {
+    width: fit-content;
+
+    max-width: 85%;
+
+    margin-bottom: 10px;
+
+    padding: 12px 15px;
+
+    background: white;
+
+    color: #2a211c;
+
+    border-radius: 5px 18px 18px 18px;
+
+    font-size: 14px;
+
+    line-height: 1.5;
+
+    box-shadow:
+        0 4px 15px rgba(50,30,15,0.06);
+}
+
+
+.user-message {
+    width: fit-content;
+
+    max-width: 80%;
+
+    margin: 10px 0 10px auto;
+
+    padding: 12px 15px;
+
+    background: #d89a5b;
+
+    color: #17130f;
+
+    border-radius: 18px 5px 18px 18px;
+
+    font-size: 14px;
+
+    line-height: 1.5;
+}
+
+
+
+/* ==================================================
+   QUICK OPTIONS
+================================================== */
+
+.quick-options {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 8px;
+
+    margin-top: 15px;
+}
+
+
+.quick-options button {
+    padding: 9px 12px;
+
+    border: 1px solid #d89a5b;
+
+    border-radius: 20px;
+
+    background: transparent;
+
+    color: #6e4325;
+
+    font-size: 12px;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+
+.quick-options button:hover {
+    background: #d89a5b;
+
+    color: white;
+
+    transform: translateY(-2px);
+}
+
+
+
+/* ==================================================
+   CHAT INPUT
+================================================== */
+
+.chatbot-input {
+    padding: 14px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    background: white;
+
+    border-top: 1px solid #ddd3ca;
+}
+
+
+.chatbot-input input {
+    flex: 1;
+
+    padding: 10px;
+
+    border: none;
+
+    outline: none;
+
+    color: #17130f;
+
+    font-size: 14px;
+}
+
+
+.chatbot-input button {
+    flex-shrink: 0;
+
+    width: 42px;
+
+    height: 42px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background: #d89a5b;
+
+    color: #17130f;
+
+    font-size: 17px;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+
+.chatbot-input button:hover {
+    background: #e8a865;
+
+    transform: scale(1.08);
+}
+
+
+.chatbot-input button:disabled {
+    opacity: 0.5;
+
+    cursor: not-allowed;
+}
+
+
+
+/* ==================================================
+   TYPING
+================================================== */
+
+.typing-message {
+    opacity: 0.7;
+
+    font-style: italic;
+
+    animation: typingPulse 0.8s infinite alternate;
+}
+
+
+@keyframes typingPulse {
+
+    from {
+        opacity: 0.4;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+
+
+/* ==================================================
+   CHAT SCROLLBAR
+================================================== */
+
+.chatbot-messages::-webkit-scrollbar {
+    width: 5px;
+}
+
+
+.chatbot-messages::-webkit-scrollbar-thumb {
+    background: #c8a17d;
+
+    border-radius: 10px;
+}
+
+
+
+/* ==================================================
+   TABLET
+================================================== */
+
+@media (max-width: 900px) {
+
+    .nav-links {
+        display: none;
+    }
+
+
+    .hero {
+        flex-direction: column;
+
+        text-align: center;
+
+        padding-top: 140px;
+    }
+
+
+    .hero-content,
+    .hero-image {
+        width: 100%;
+    }
+
+
+    .hero-description {
+        margin-left: auto;
+
+        margin-right: auto;
+    }
+
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+
+    .hero-image {
+        margin-top: 70px;
+    }
+
+
+    .hero h1 {
+        font-size: clamp(65px, 16vw, 100px);
+
+        letter-spacing: -4px;
+    }
+
+
+    .menu-grid {
+        grid-template-columns: 1fr;
+
+        max-width: 550px;
+
+        margin-left: auto;
+
+        margin-right: auto;
+
+        margin-top: 55px;
+    }
+
+
+    .story-section {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 50px;
+    }
+
+
+    .story-number {
+        font-size: 160px;
+
+        letter-spacing: -10px;
+    }
+
+
+    footer {
+        flex-direction: column;
+
+        text-align: center;
+    }
+
+
+    .footer-links {
+        flex-wrap: wrap;
+
+        justify-content: center;
+    }
+}
+
+
+
+/* ==================================================
+   PHONE
+================================================== */
+
+@media (max-width: 500px) {
+
+    .navbar {
+        padding: 0 5%;
+    }
+
+
+    .logo {
+        font-size: 15px;
+
+        letter-spacing: 2px;
+    }
+
+
+    .order-btn {
+        padding: 10px 16px;
+
+        font-size: 12px;
+    }
+
+
+    .hero {
+        padding-left: 5%;
+
+        padding-right: 5%;
+    }
+
+
+    .hero h1 {
+        font-size: 64px;
+
+        letter-spacing: -3px;
+    }
+
+
+    .hero-buttons {
+        flex-direction: column;
+
+        align-items: center;
+    }
+
+
+    .coffee-card {
+        width: 280px;
+
+        height: 360px;
+    }
+
+
+    .menu-section {
+        padding: 90px 5%;
+    }
+
+
+    .drink-image {
+        height: 280px;
+    }
+
+
+    .menu-section > h2,
+    .story-content h2,
+    .brewbot-section h2 {
+        letter-spacing: -2px;
+    }
+
+
+    .chatbot {
+        width: calc(100% - 30px);
+
+        height: 65vh;
+
+        right: 15px;
+
+        bottom: 95px;
+    }
+
+
+    .brewbot-floating {
+        width: 58px;
+
+        height: 58px;
+
+        right: 18px;
+
+        bottom: 18px;
+    }
+
+}
