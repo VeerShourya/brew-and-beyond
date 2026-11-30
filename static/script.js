@@ -1,3 +1,18 @@
+// Creator intro: show once per browser session
+document.documentElement.classList.add("loader-active");
+document.addEventListener("DOMContentLoaded", () => {
+  const loader = document.getElementById("creatorLoader");
+  if (!loader) return;
+  document.body.classList.add("loader-active");
+  if (sessionStorage.getItem("brewBeyondIntroSeen")) { loader.remove(); document.body.classList.remove("loader-active"); return; }
+  window.setTimeout(() => {
+    loader.classList.add("hide");
+    document.body.classList.remove("loader-active");
+    sessionStorage.setItem("brewBeyondIntroSeen","1");
+    window.setTimeout(() => loader.remove(), 850);
+  }, 2850);
+});
+
 const brewbotButton = document.getElementById("brewbotButton");
 const chatbot = document.getElementById("chatbot");
 const closeChat = document.getElementById("closeChat");

@@ -1461,3 +1461,59 @@ body{background:var(--espresso);background-image:radial-gradient(circle at 70% 1
 .brewbot-section{background:radial-gradient(circle at center,#4a2513,#190c07 65%)!important}.brewbot-big-icon{filter:drop-shadow(0 12px 20px rgba(0,0,0,.4))}
 @media(max-width:1050px){.experience-grid{grid-template-columns:repeat(2,1fr)}.hero{gap:20px}.experience-title{font-size:62px!important}.hero-shaker{width:100%!important}}
 @media(max-width:760px){.navbar{padding:0 5%}.nav-links{display:none}.hero{padding-top:120px;flex-direction:column}.hero-content,.hero-image{width:100%!important}.experience-title{font-size:54px!important;letter-spacing:-3px!important}.hero-image{margin-top:20px}.experience-grid{grid-template-columns:1fr}.experience-grid article{border-radius:50px 50px 24px 24px}.experience-banner{flex-direction:column;gap:22px;text-align:center}.menu-grid{grid-template-columns:1fr!important}}
+
+/* Final home espresso-machine accent */
+.hero-image { position: relative; }
+.floating-espresso-machine {
+    position: absolute;
+    width: 210px;
+    left: -105px;
+    bottom: -35px;
+    z-index: 5;
+    mix-blend-mode: multiply;
+    filter: drop-shadow(0 22px 28px rgba(0,0,0,.38));
+    animation: espressoFloat 4.8s ease-in-out infinite;
+    border-radius: 26px;
+}
+@keyframes espressoFloat { 50% { transform: translateY(-13px) rotate(-1.5deg); } }
+@media(max-width:1050px){.floating-espresso-machine{width:165px;left:-45px;bottom:-25px}}
+@media(max-width:760px){.floating-espresso-machine{width:125px;left:0;bottom:-30px;opacity:.95}}
+
+
+/* Creator credit */
+.footer-credit {
+    text-align: right;
+}
+.creator-credit {
+    margin-top: 7px;
+    font-size: 0.82rem;
+    letter-spacing: 0.04em;
+    color: #dca15f;
+}
+.creator-credit strong {
+    color: #fff3e3;
+    font-weight: 600;
+}
+@media (max-width: 768px) {
+    .footer-credit { text-align: center; }
+}
+
+
+/* ===== CINEMATIC CREATOR INTRO ===== */
+.creator-loader{position:fixed;inset:0;z-index:99999;display:grid;place-items:center;background:radial-gradient(circle at 50% 36%,#5b2f1f 0,#32180f 35%,#160a06 72%,#0c0503 100%);color:#fff3e3;transition:opacity .75s ease,visibility .75s ease;overflow:hidden}
+.creator-loader::before{content:"";position:absolute;inset:-30%;background:radial-gradient(circle,rgba(224,157,88,.12),transparent 38%);animation:loaderGlow 3s ease-in-out infinite}
+.creator-loader.hide{opacity:0;visibility:hidden;pointer-events:none}
+.creator-loader-inner{position:relative;text-align:center;width:min(86vw,620px);padding:42px 24px}
+.loader-cup{position:relative;display:inline-block;font-size:52px;margin-bottom:16px;filter:drop-shadow(0 12px 22px rgba(0,0,0,.35));animation:cupFloat 2s ease-in-out infinite}
+.steam{position:absolute;top:-20px;width:2px;height:25px;background:linear-gradient(transparent,rgba(255,243,227,.7),transparent);border-radius:50%;animation:steamRise 1.7s ease-in-out infinite}
+.steam-one{left:19px}.steam-two{left:29px;animation-delay:.3s}.steam-three{left:39px;animation-delay:.6s}
+.loader-brand{font-family:Georgia,serif;font-size:clamp(1.65rem,4vw,2.5rem);letter-spacing:.22em;font-weight:700;color:#f6d1a5;text-shadow:0 4px 24px rgba(220,161,95,.18)}
+.loader-rule{width:76px;height:1px;margin:18px auto;background:linear-gradient(90deg,transparent,#dca15f,transparent)}
+.loader-kicker{font-size:.68rem;letter-spacing:.28em;color:#c79a72;margin:0 0 8px}
+.creator-loader h1{font-family:Georgia,serif;font-size:clamp(1.45rem,4.5vw,2.7rem);letter-spacing:.08em;margin:0;color:#fffaf4}
+.loader-status{margin:26px 0 12px;color:#c9a98e;font-size:.88rem;letter-spacing:.08em}
+.loader-track{height:2px;width:min(320px,75vw);margin:auto;background:rgba(255,255,255,.12);overflow:hidden;border-radius:99px}
+.loader-track span{display:block;height:100%;width:0;background:linear-gradient(90deg,#a55b2f,#f1bc79);box-shadow:0 0 12px #dca15f;animation:loaderProgress 2.65s cubic-bezier(.2,.7,.2,1) forwards}
+.loader-dots{display:inline-block;width:18px;overflow:hidden;vertical-align:bottom;animation:dots 1.2s steps(4,end) infinite}
+@keyframes loaderProgress{to{width:100%}}@keyframes cupFloat{50%{transform:translateY(-7px)}}@keyframes steamRise{0%{transform:translateY(7px) scaleX(.8);opacity:0}45%{opacity:.8}100%{transform:translateY(-12px) scaleX(1.6);opacity:0}}@keyframes loaderGlow{50%{transform:scale(1.1);opacity:.65}}@keyframes dots{0%{width:0}100%{width:18px}}
+body.loader-active{overflow:hidden}
