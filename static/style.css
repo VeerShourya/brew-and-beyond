@@ -663,6 +663,57 @@ input {
 
 
 
+
+
+.story-lead {
+    color: #f2dfca !important;
+    font-size: 20px !important;
+    font-weight: 600;
+}
+
+.story-highlights {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin-top: 32px;
+}
+
+.story-highlight {
+    padding: 20px;
+    border: 1px solid rgba(216, 154, 91, 0.22);
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.035);
+}
+
+.story-highlight strong {
+    display: block;
+    margin-bottom: 8px;
+    color: #d89a5b;
+    font-size: 15px;
+}
+
+.story-highlight span {
+    color: #b7aaa0;
+    font-size: 14px;
+    line-height: 1.55;
+}
+
+.story-content .story-quote {
+    margin-top: 32px !important;
+    padding-left: 18px;
+    border-left: 3px solid #d89a5b;
+    color: #f2dfca !important;
+    font-style: italic;
+    font-weight: 600;
+}
+
+@media (max-width: 700px) {
+    .story-highlights {
+        grid-template-columns: 1fr;
+    }
+}
+
+
 /* ==================================================
    BREWBOT PROMO
 ================================================== */
