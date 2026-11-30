@@ -71,13 +71,8 @@ MENU:
 7. Oreo Coffee Frappe — ₹249 — thick cold coffee frappe blended with Oreo.
 8. Grilled Paneer Sandwich — ₹199 — toasted paneer, vegetables and cheese sandwich.
 9. Butter Croissant — ₹129 — flaky buttery bakery croissant.
-10. Chocolate Truffle Cake — ₹189 — rich chocolate cake with ganache.
-11. Loaded Veggie Wrap — ₹189 — toasted wrap with vegetables and creamy sauce.
-12. Truffle Mushroom Melt — ₹349 — sautéed mushrooms, truffle cream and melted cheese on sourdough.
-13. Pesto Paneer Focaccia — ₹329 — grilled paneer, basil pesto, roasted peppers and mozzarella.
-14. Peri-Peri Chicken Croissant — ₹379 — grilled chicken, peri-peri aioli, cheese and lettuce in a buttery croissant.
-15. Pink Sauce Pasta — ₹389 — creamy tomato-parmesan sauce, basil and garlic.
-16. Biscoff French Toast — ₹349 — brioche, Biscoff cream, berries and vanilla ice cream.
+10. Loaded Veggie Wrap — ₹189 — toasted wrap with vegetables and creamy sauce.
+11. Pesto Paneer Focaccia — ₹329 — grilled paneer, basil pesto, roasted peppers and mozzarella.
 
 RECOMMENDATIONS:
 

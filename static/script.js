@@ -244,3 +244,29 @@ quickButtons.forEach(function (button) {
     });
 
 });
+// ===== BREW & BEYOND CUSTOM CURSOR =====
+(() => {
+  if (!window.matchMedia('(pointer: fine)').matches) return;
+  const dot = document.createElement('div');
+  const ring = document.createElement('div');
+  dot.className = 'brew-cursor-dot';
+  ring.className = 'brew-cursor-ring';
+  document.body.append(dot, ring);
+  let mx = innerWidth / 2, my = innerHeight / 2, rx = mx, ry = my, lastSpark = 0;
+  addEventListener('mousemove', e => {
+    mx = e.clientX; my = e.clientY;
+    dot.style.left = mx + 'px'; dot.style.top = my + 'px';
+    const now = performance.now();
+    if (now - lastSpark > 48) {
+      lastSpark = now;
+      const s = document.createElement('i'); s.className = 'brew-cursor-spark';
+      s.style.left = (mx - 2) + 'px'; s.style.top = (my - 2) + 'px';
+      s.style.setProperty('--sx', ((Math.random()-.5)*18) + 'px');
+      s.style.setProperty('--sy', (8 + Math.random()*14) + 'px');
+      document.body.appendChild(s); setTimeout(() => s.remove(), 600);
+    }
+  });
+  const tick = () => { rx += (mx-rx)*.16; ry += (my-ry)*.16; ring.style.left=rx+'px'; ring.style.top=ry+'px'; requestAnimationFrame(tick); }; tick();
+  document.addEventListener('mouseover', e => { if (e.target.closest('a,button,.menu-card')) ring.classList.add('is-hovering'); });
+  document.addEventListener('mouseout', e => { if (e.target.closest('a,button,.menu-card')) ring.classList.remove('is-hovering'); });
+})();
