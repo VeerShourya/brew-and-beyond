@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Brew & Beyond</title>
+
+    <!-- CSS FROM FLASK STATIC FOLDER -->
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+
+<body>
+
+
+<!-- ==========================================
+     NAVBAR
+========================================== -->
+
+<nav class="navbar">
+
+    <div class="logo">
+        BREW & BEYOND
+    </div>
+
+    <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">Our Story</a>
+        <a href="#brewbot">BrewBot</a>
+    </div>
+
+    <button class="order-btn">
+        Order Now
+    </button>
+
+</nav>
+
+
+
+<!-- ==========================================
+     HERO
+========================================== -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <p class="small-text">
+            MORE THAN JUST COFFEE
+        </p>
+
+        <h1>
+            BREW.<br>
+            SIP.<br>
+            <span>BEYOND.</span>
+        </h1>
+
+        <p class="hero-description">
+            Crafted coffee, bold flavours and unforgettable moments.
+            <br>
+            Welcome to Brew & Beyond.
+        </p>
+
+
+        <div class="hero-buttons">
+
+            <a href="#menu"
+               class="main-btn">
+
+                Explore Menu
+
+            </a>
+
+
+            <a href="#brewbot"
+               class="second-btn">
+
+                Ask BrewBot ☕
+
+            </a>
+
+        </div>
+
+    </div>
+
+
+
+    <div class="hero-image">
+
+        <div class="coffee-card">
+
+            <span>☕</span>
+
+            <h2>
+                Your perfect brew awaits.
+            </h2>
+
+            <p>
+                Crafted with passion.
+                <br>
+                Served with personality.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ==========================================
+     MENU
+========================================== -->
+
+<section class="menu-section" id="menu">
+
+    <p class="section-label">
+        OUR FAVOURITES
+    </p>
+
+    <h2>
+        Pick Your
+        <span>Perfect Brew.</span>
+    </h2>
+
+
+    <div class="menu-grid">
+
+
+        <!-- PISTACHIO -->
+
+        <div class="menu-card">
+
+            <div class="drink-image">
+
+                <img
+                    src="{{ url_for('static', filename='images/pistachio-latte.png') }}"
+                    alt="Pistachio Cloud Latte">
+
+            </div>
+
+
+            <div class="menu-info">
+
+                <p class="category">
+                    SIGNATURE COFFEE
+                </p>
+
+                <h3>
+                    Pistachio Cloud Latte
+                </h3>
+
+                <p>
+                    Creamy, smooth and nutty pistachio goodness.
+                </p>
+
+
+                <div class="menu-bottom">
+
+                    <strong>
+                        ₹329
+                    </strong>
+
+                    <button
+                        onclick="askAboutDrink('Pistachio Cloud Latte')">
+
+                        Ask BrewBot →
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- STRAWBERRY MATCHA -->
+
+        <div class="menu-card">
+
+            <div class="drink-image">
+
+                <img
+                    src="{{ url_for('static', filename='images/strawberry-matcha.png') }}"
+                    alt="Strawberry Matcha">
+
+            </div>
+
+
+            <div class="menu-info">
+
+                <p class="category">
+                    REFRESHING
+                </p>
+
+                <h3>
+                    Strawberry Matcha
+                </h3>
+
+                <p>
+                    Earthy matcha meets sweet, refreshing strawberry.
+                </p>
+
+
+                <div class="menu-bottom">
+
+                    <strong>
+                        ₹349
+                    </strong>
+
+                    <button
+                        onclick="askAboutDrink('Strawberry Matcha')">
+
+                        Ask BrewBot →
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- BISCOFF -->
+
+        <div class="menu-card">
+
+            <div class="drink-image">
+
+                <img
+                    src="{{ url_for('static', filename='images/biscoff-latte.png') }}"
+                    alt="Biscoff Tiramisu Latte">
+
+            </div>
+
+
+            <div class="menu-info">
+
+                <p class="category">
+                    SWEET & BOLD
+                </p>
+
+                <h3>
+                    Biscoff Tiramisu Latte
+                </h3>
+
+                <p>
+                    Espresso meets creamy Biscoff and tiramisu flavours.
+                </p>
+
+
+                <div class="menu-bottom">
+
+                    <strong>
+                        ₹349
+                    </strong>
+
+                    <button
+                        onclick="askAboutDrink('Biscoff Tiramisu Latte')">
+
+                        Ask BrewBot →
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- ==========================================
+     OUR STORY
+========================================== -->
+
+<section class="story-section" id="about">
+
+    <div class="story-number">01</div>
+
+    <div class="story-content">
+        <p class="section-label">OUR STORY — BREW &amp; BEYOND</p>
+
+        <h2>Born from campus life.<br><span>Built for students.</span></h2>
+
+        <p class="story-lead">
+            It started with one simple question: why should a good coffee experience come at a high price?
+        </p>
+
+        <p>
+            As students at UPES, Dehradun, we saw how lectures, assignments, group projects and long study sessions often ended with the same need — a comfortable place to relax, meet friends and enjoy a good coffee. But for students, a simple café break can sometimes feel like a luxury.
+        </p>
+
+        <p>
+            That inspired Brew &amp; Beyond: a café imagined by students, for students — combining quality, affordability and a welcoming atmosphere without compromising on the experience.
+        </p>
+
+        <div class="story-highlights">
+            <div class="story-highlight"><strong>🎓 Student First</strong><span>Student-friendly pricing and college ID discounts.</span></div>
+            <div class="story-highlight"><strong>☕ Quality in Every Cup</strong><span>Bold flavours, consistency and carefully prepared drinks.</span></div>
+            <div class="story-highlight"><strong>🤝 More Than Coffee</strong><span>A space for conversations, creativity, friendships and ideas.</span></div>
+            <div class="story-highlight"><strong>🤖 Technology Meets Coffee</strong><span>BrewBot helps customers explore the menu and find their perfect drink.</span></div>
+        </div>
+
+        <p class="story-quote">
+            “Every great idea begins somewhere. Ours began with a cup of coffee.”
+        </p>
+    </div>
+
+</section>
+
+
+
+<!-- ==========================================
+     BREWBOT PROMO
+========================================== -->
+
+<section class="brewbot-section" id="brewbot">
+
+    <div class="brewbot-big-icon">
+        ☕
+    </div>
+
+
+    <p class="section-label">
+        MEET YOUR AI BARISTA
+    </p>
+
+
+    <h2>
+        Not sure what to order?
+        <br>
+        <span>Ask BrewBot.</span>
+    </h2>
+
+
+    <p>
+        Tell BrewBot your mood, cravings or preferences
+        and let our AI café assistant find your perfect drink.
+    </p>
+
+
+    <button
+        class="meet-brewbot-btn"
+        id="openBrewBot">
+
+        Chat with BrewBot →
+
+    </button>
+
+</section>
+
+
+
+<!-- ==========================================
+     FOOTER
+========================================== -->
+
+<footer>
+
+    <div class="footer-brand">
+
+        <h2>
+            BREW & BEYOND
+        </h2>
+
+        <p>
+            More than just coffee.
+        </p>
+
+    </div>
+
+
+    <div class="footer-links">
+
+        <a href="#home">Home</a>
+
+        <a href="#menu">Menu</a>
+
+        <a href="#about">Our Story</a>
+
+        <a href="#brewbot">BrewBot</a>
+
+    </div>
+
+
+    <p>
+        © 2026 Brew & Beyond
+    </p>
+
+</footer>
+
+
+
+<!-- ==========================================
+     FLOATING BREWBOT BUTTON
+========================================== -->
+
+<button
+    class="brewbot-floating"
+    id="brewbotButton">
+
+    ☕
+
+</button>
+
+
+
+<!-- ==========================================
+     BREWBOT CHAT WINDOW
+========================================== -->
+
+<div class="chatbot" id="chatbot">
+
+
+    <!-- HEADER -->
+
+    <div class="chatbot-header">
+
+        <div>
+
+            <h3>
+                ☕ BrewBot
+            </h3>
+
+            <p>
+                Your AI café assistant
+            </p>
+
+        </div>
+
+
+        <button id="closeChat">
+            ×
+        </button>
+
+    </div>
+
+
+
+    <!-- MESSAGES -->
+
+    <div
+        class="chatbot-messages"
+        id="chatMessages">
+
+
+        <div class="bot-message">
+
+            <p>
+                Hey! 👋 I'm BrewBot.
+                Welcome to Brew & Beyond!
+            </p>
+
+        </div>
+
+
+        <div class="bot-message">
+
+            <p>
+                What are you in the mood for today?
+            </p>
+
+        </div>
+
+
+
+        <!-- QUICK OPTIONS -->
+
+        <div class="quick-options">
+
+            <button>
+                ☕ Coffee
+            </button>
+
+            <button>
+                🍵 Matcha
+            </button>
+
+            <button>
+                ✨ Surprise Me
+            </button>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- INPUT -->
+
+    <div class="chatbot-input">
+
+        <input
+            type="text"
+            id="userInput"
+            placeholder="Ask BrewBot..."
+            autocomplete="off">
+
+        <button id="sendButton">
+            ➤
+        </button>
+
+    </div>
+
+</div>
+
+
+
+<!-- ==========================================
+     JAVASCRIPT FROM FLASK STATIC FOLDER
+========================================== -->
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+
+</body>
+
+</html>
