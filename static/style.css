@@ -1428,3 +1428,14 @@ footer p {
     }
 
 }
+.hero-shaker {
+    width: 210px;
+    max-height: 210px;
+    object-fit: contain;
+    margin-bottom: 18px;
+    filter: drop-shadow(0 18px 22px rgba(0,0,0,.35));
+    animation: shakerFloat 3.2s ease-in-out infinite;
+}
+@keyframes shakerFloat { 0%,100%{transform:translateY(0) rotate(-4deg)} 50%{transform:translateY(-12px) rotate(3deg)} }
+.text-menu-card { min-height: 255px; }
+.text-menu-card .menu-info { padding-top: 30px; }

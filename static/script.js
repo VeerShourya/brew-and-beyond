@@ -1,6 +1,7 @@
 const brewbotButton = document.getElementById("brewbotButton");
 const chatbot = document.getElementById("chatbot");
 const closeChat = document.getElementById("closeChat");
+const openBrewBot = document.getElementById("openBrewBot");
 
 const userInput = document.getElementById("userInput");
 const sendButton = document.getElementById("sendButton");
@@ -21,6 +22,22 @@ brewbotButton.onclick = function () {
     userInput.focus();
 };
 
+
+if (openBrewBot) {
+    openBrewBot.onclick = function () {
+        chatbot.style.display = "flex";
+        chatbot.style.visibility = "visible";
+        chatbot.style.opacity = "1";
+        userInput.focus();
+    };
+}
+
+function askAboutDrink(drinkName) {
+    chatbot.style.display = "flex";
+    chatbot.style.visibility = "visible";
+    chatbot.style.opacity = "1";
+    sendMessage("Tell me about " + drinkName + " and whether you recommend it.");
+}
 
 // CLOSE CHATBOT
 closeChat.onclick = function () {

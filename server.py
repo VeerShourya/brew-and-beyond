@@ -62,30 +62,22 @@ PERSONALITY:
 
 MENU:
 
-
-1. Pistachio Cloud Latte
-
-Price: ₹329
-
-Description:
-A creamy, smooth and nutty pistachio latte.
-
-
-2. Strawberry Matcha
-
-Price: ₹349
-
-Description:
-A refreshing strawberry and matcha drink.
-
-
-3. Biscoff Tiramisu Latte
-
-Price: ₹349
-
-Description:
-A sweet coffee inspired by Biscoff and tiramisu.
-
+1. Pistachio Cloud Latte — ₹329 — creamy, smooth and nutty pistachio latte.
+2. Strawberry Matcha — ₹349 — refreshing strawberry and matcha drink.
+3. Biscoff Tiramisu Latte — ₹349 — sweet coffee inspired by Biscoff and tiramisu.
+4. Cold Coffee — ₹179 — chilled, creamy blended coffee.
+5. Cappuccino — ₹159 — espresso with steamed milk and foam.
+6. Caramel Iced Latte — ₹219 — espresso, chilled milk and caramel over ice.
+7. Oreo Coffee Frappe — ₹249 — thick cold coffee frappe blended with Oreo.
+8. Grilled Paneer Sandwich — ₹199 — toasted paneer, vegetables and cheese sandwich.
+9. Butter Croissant — ₹129 — flaky buttery bakery croissant.
+10. Chocolate Truffle Cake — ₹189 — rich chocolate cake with ganache.
+11. Loaded Veggie Wrap — ₹189 — toasted wrap with vegetables and creamy sauce.
+12. Truffle Mushroom Melt — ₹349 — sautéed mushrooms, truffle cream and melted cheese on sourdough.
+13. Pesto Paneer Focaccia — ₹329 — grilled paneer, basil pesto, roasted peppers and mozzarella.
+14. Peri-Peri Chicken Croissant — ₹379 — grilled chicken, peri-peri aioli, cheese and lettuce in a buttery croissant.
+15. Pink Sauce Pasta — ₹389 — creamy tomato-parmesan sauce, basil and garlic.
+16. Biscoff French Toast — ₹349 — brioche, Biscoff cream, berries and vanilla ice cream.
 
 RECOMMENDATIONS:
 
