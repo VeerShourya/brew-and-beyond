@@ -33,6 +33,7 @@
         <a href="#menu">Menu</a>
         <a href="#about">Our Story</a>
         <a href="#brewbot">BrewBot</a>
+        <a href="#experience">Experience</a>
     </div>
 
     <button class="order-btn">
@@ -51,20 +52,17 @@
 
     <div class="hero-content">
 
-        <p class="small-text">
-            MORE THAN JUST COFFEE
-        </p>
+        <p class="small-text">YOUR JOURNEY WITH US</p>
 
-        <h1>
-            BREW.<br>
-            SIP.<br>
-            <span>BEYOND.</span>
+        <h1 class="experience-title">
+            The<br>
+            Brew &amp; Beyond<br>
+            <span>Experience.</span>
         </h1>
 
         <p class="hero-description">
-            Crafted coffee, bold flavours and unforgettable moments.
-            <br>
-            Welcome to Brew & Beyond.
+            More than just coffee — it’s a vibe, a community,
+            <br>and a little escape from your everyday.
         </p>
 
 
@@ -73,7 +71,7 @@
             <a href="#menu"
                class="main-btn">
 
-                Explore Menu
+                Explore Our Experience
 
             </a>
 
@@ -93,20 +91,10 @@
 
     <div class="hero-image">
 
-        <div class="coffee-card">
-
+        <div class="coffee-card premium-hero-card">
+            <span class="hero-spark">✦</span>
             <img class="hero-shaker" src="{{ url_for('static', filename='images/coffee-shaker.png') }}" alt="Brew & Beyond iced coffee shaker">
-
-            <h2>
-                Your perfect brew awaits.
-            </h2>
-
-            <p>
-                Crafted with passion.
-                <br>
-                Served with personality.
-            </p>
-
+            <span class="bean bean-one">●</span><span class="bean bean-two">●</span>
         </div>
 
     </div>
@@ -281,12 +269,12 @@
 
 
 
-        <div class="menu-card text-menu-card"><div class="menu-info"><p class="category">CLASSIC COFFEE</p><h3>Cold Coffee</h3><p>Chilled, creamy coffee blended smooth for an everyday caffeine fix.</p><div class="menu-bottom"><strong>₹179</strong><button onclick="askAboutDrink('Cold Coffee')">Ask BrewBot →</button></div></div></div>
+        <div class="menu-card"><div class="drink-image photo-menu"><img src="{{ url_for('static', filename='images/cold-coffee.jpg') }}" alt="Cold Coffee"></div><div class="menu-info"><p class="category">CLASSIC COFFEE</p><h3>Cold Coffee</h3><p>Chilled, creamy coffee blended smooth for an everyday caffeine fix.</p><div class="menu-bottom"><strong>₹179</strong><button onclick="askAboutDrink('Cold Coffee')">Ask BrewBot →</button></div></div></div>
         <div class="menu-card text-menu-card"><div class="menu-info"><p class="category">CLASSIC COFFEE</p><h3>Cappuccino</h3><p>Rich espresso with steamed milk and a soft layer of foam.</p><div class="menu-bottom"><strong>₹159</strong><button onclick="askAboutDrink('Cappuccino')">Ask BrewBot →</button></div></div></div>
-        <div class="menu-card text-menu-card"><div class="menu-info"><p class="category">ICED FAVOURITE</p><h3>Caramel Iced Latte</h3><p>Espresso, chilled milk and caramel over ice.</p><div class="menu-bottom"><strong>₹219</strong><button onclick="askAboutDrink('Caramel Iced Latte')">Ask BrewBot →</button></div></div></div>
+        <div class="menu-card"><div class="drink-image photo-menu"><img src="{{ url_for('static', filename='images/caramel-latte.jpg') }}" alt="Caramel Iced Latte"></div><div class="menu-info"><p class="category">ICED FAVOURITE</p><h3>Caramel Iced Latte</h3><p>Espresso, chilled milk and caramel over ice.</p><div class="menu-bottom"><strong>₹219</strong><button onclick="askAboutDrink('Caramel Iced Latte')">Ask BrewBot →</button></div></div></div>
         <div class="menu-card text-menu-card"><div class="menu-info"><p class="category">SHAKES & FRAPPES</p><h3>Oreo Coffee Frappe</h3><p>Cold coffee blended with Oreo for a thick, dessert-style frappe.</p><div class="menu-bottom"><strong>₹249</strong><button onclick="askAboutDrink('Oreo Coffee Frappe')">Ask BrewBot →</button></div></div></div>
-        <div class="menu-card text-menu-card"><div class="menu-info"><p class="category">CAFE BITES</p><h3>Grilled Paneer Sandwich</h3><p>Toasted bread packed with seasoned paneer, veggies and cheese.</p><div class="menu-bottom"><strong>₹199</strong><button onclick="askAboutDrink('Grilled Paneer Sandwich')">Ask BrewBot →</button></div></div></div>
-        <div class="menu-card text-menu-card"><div class="menu-info"><p class="category">BAKERY</p><h3>Butter Croissant</h3><p>Flaky, buttery and golden — perfect alongside your coffee.</p><div class="menu-bottom"><strong>₹129</strong><button onclick="askAboutDrink('Butter Croissant')">Ask BrewBot →</button></div></div></div>
+        <div class="menu-card"><div class="drink-image photo-menu"><img src="{{ url_for('static', filename='images/paneer-sandwich.jpg') }}" alt="Grilled Paneer Sandwich"></div><div class="menu-info"><p class="category">CAFE BITES</p><h3>Grilled Paneer Sandwich</h3><p>Toasted bread packed with seasoned paneer, veggies and cheese.</p><div class="menu-bottom"><strong>₹199</strong><button onclick="askAboutDrink('Grilled Paneer Sandwich')">Ask BrewBot →</button></div></div></div>
+        <div class="menu-card"><div class="drink-image photo-menu"><img src="{{ url_for('static', filename='images/butter-croissant.jpg') }}" alt="Butter Croissant"></div><div class="menu-info"><p class="category">BAKERY</p><h3>Butter Croissant</h3><p>Flaky, buttery and golden — perfect alongside your coffee.</p><div class="menu-bottom"><strong>₹129</strong><button onclick="askAboutDrink('Butter Croissant')">Ask BrewBot →</button></div></div></div>
         <div class="menu-card text-menu-card"><div class="menu-info"><p class="category">DESSERT</p><h3>Chocolate Truffle Cake</h3><p>Rich chocolate cake with a smooth, indulgent ganache finish.</p><div class="menu-bottom"><strong>₹189</strong><button onclick="askAboutDrink('Chocolate Truffle Cake')">Ask BrewBot →</button></div></div></div>
         <div class="menu-card text-menu-card"><div class="menu-info"><p class="category">QUICK BITE</p><h3>Loaded Veggie Wrap</h3><p>Fresh vegetables, creamy sauce and seasoning wrapped and toasted.</p><div class="menu-bottom"><strong>₹189</strong><button onclick="askAboutDrink('Loaded Veggie Wrap')">Ask BrewBot →</button></div></div></div>
 
@@ -341,6 +329,21 @@
 
 </section>
 
+
+
+<section class="experience-section" id="experience">
+  <p class="section-label">THE BREW &amp; BEYOND EXPERIENCE</p>
+  <h2>More than coffee.<br><span>A complete experience.</span></h2>
+  <p class="experience-lead">Every detail is designed to make your café visit enjoyable, convenient and memorable.</p>
+  <div class="experience-grid">
+    <article><div class="experience-photo"><img src="{{ url_for('static', filename='images/cold-coffee.jpg') }}" alt="Affordable coffee"></div><h3>₹ Affordable Without Compromise</h3><p>Premium coffee, great experiences — at student-friendly prices.</p></article>
+    <article><div class="experience-photo ambience"><span>BREW<br>&amp; BEYOND</span></div><h3>▣ A Space for Every Mood</h3><p>Study, work, catch up or simply unwind in your space.</p></article>
+    <article><div class="experience-photo"><img src="{{ url_for('static', filename='images/caramel-cold-brew.jpg') }}" alt="Quality coffee"></div><h3>✦ Quality in Every Cup</h3><p>Carefully brewed. Consistently delicious. Always fresh.</p></article>
+    <article><div class="experience-photo tech"><span>⌘</span></div><h3>⌨ Technology Meets Coffee</h3><p>With BrewBot, explore the perfect blend of tech &amp; taste.</p></article>
+    <article><div class="experience-photo community"><span>☕ ☕ ☕</span></div><h3>● More Than Customers</h3><p>Connect, share and be a part of the Brew &amp; Beyond community.</p></article>
+  </div>
+  <div class="experience-banner"><em>Come, experience,<br>be a part of something bigger.</em><a href="#menu">Visit Our Café →</a></div>
+</section>
 
 
 <!-- ==========================================
