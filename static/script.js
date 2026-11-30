@@ -10,7 +10,7 @@ document.addEventListener("DOMContentLoaded", () => {
     document.body.classList.remove("loader-active");
     sessionStorage.setItem("brewBeyondIntroSeen","1");
     window.setTimeout(() => loader.remove(), 850);
-  }, 2850);
+  }, 3650);
 });
 
 const brewbotButton = document.getElementById("brewbotButton");

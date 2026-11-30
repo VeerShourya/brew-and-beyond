@@ -19,14 +19,18 @@
 
 <!-- CINEMATIC CREATOR LOADING SCREEN -->
 <div id="creatorLoader" class="creator-loader" aria-label="Brew & Beyond loading">
+  <div class="cinematic-orb orb-one"></div><div class="cinematic-orb orb-two"></div>
+  <div class="coffee-particles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
   <div class="creator-loader-inner">
-    <div class="loader-cup"><span class="steam steam-one"></span><span class="steam steam-two"></span><span class="steam steam-three"></span>☕</div>
-    <div class="loader-brand">BREW &amp; BEYOND</div>
-    <div class="loader-rule"></div>
+    <div class="cinematic-emblem"><span class="steam steam-one"></span><span class="steam steam-two"></span><span class="steam steam-three"></span><span class="cup-glyph">☕</span></div>
+    <p class="intro-eyebrow">WELCOME TO</p>
+    <div class="loader-brand"><span>BREW</span><b>&amp;</b><span>BEYOND</span></div>
+    <div class="loader-rule"><i></i></div>
     <p class="loader-kicker">DESIGNED &amp; DEVELOPED BY</p>
-    <h1>SHOURYA VEER SINGH</h1>
+    <h1><span>SHOURYA</span> <span>VEER</span> <span>SINGH</span></h1>
     <p class="loader-status">Brewing your experience<span class="loader-dots">...</span></p>
     <div class="loader-track"><span></span></div>
+    <p class="intro-signoff">COFFEE • COMMUNITY • CREATIVITY</p>
   </div>
 </div>
 
@@ -104,9 +108,7 @@
 
 
     <div class="hero-image">
-        <img class="floating-espresso-machine" src="{{ url_for('static', filename='images/espresso-machine.png') }}" alt="Espresso machine brewing coffee">
-
-        <div class="coffee-card premium-hero-card">
+<div class="coffee-card premium-hero-card">
             <span class="hero-spark">✦</span>
             <img class="hero-shaker" src="{{ url_for('static', filename='images/coffee-shaker.png') }}" alt="Brew & Beyond iced coffee shaker">
             <span class="bean bean-one">●</span><span class="bean bean-two">●</span>
